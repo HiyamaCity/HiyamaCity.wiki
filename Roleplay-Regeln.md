@@ -5,10 +5,10 @@ Jedem Teammitglied steht zu, die Strafe nach eigenem Ermessen und Härte des Ver
 Hier werden einige Begriffe, die für das Roleplayen wichtig sind, aufgezählt und erklärt.
 
 ## In Character (IC)
-Dinge die ein Charakter sagt. IC zählt für den gesamten normalen Minecraft-Chat (sprich alles außerhalb Commands, welche mit "/" in der Nachricht beginnen, und dem [OOC-Chat](#out-of-character-(ooc))).
+Dinge die ein Charakter sagt. IC zählt für den gesamten normalen Minecraft-Chat (sprich alles außerhalb Commands, welche mit "/" in der Nachricht beginnen, und dem [OOC-Chat](#out-of-character-ooc)).
 
 ## Out of Character (OOC)
-Dinge die außerhalb des Roleplays gesagt werden (sprich alles was im Chat mit "-" am Anfang der Nachricht geschrieben wird). Alle Informationen die hier übermittelt werden dürfen nicht im [IC](#in-character-(ic)) genutzt werden.
+Dinge die außerhalb des Roleplays gesagt werden (sprich alles was im Chat mit "-" am Anfang der Nachricht geschrieben wird). Alle Informationen die hier übermittelt werden dürfen nicht im [IC](#in-character-ic) genutzt werden.
 
 ## Personal Character (PC)
 
@@ -58,7 +58,7 @@ TBD
 ## Godmodding
 
 ### Definition
-Das so stark wie Möglich Machen seines [PC](#personal-character-(pc)). Beispielsweise durch Superkräfte wie unbesiegbarkeit oder außerordentliche Fähigkeiten wie z.B. dem aus Ausweichen jeden Angriffs.
+Das so stark wie Möglich Machen seines [PC](#personal-character-pc). Beispielsweise durch Superkräfte wie unbesiegbarkeit oder außerordentliche Fähigkeiten wie z.B. dem aus Ausweichen jeden Angriffs.
 
 ### Strafe
 TBD
@@ -66,7 +66,7 @@ TBD
 ## Powergaming
 
 ### Definition
-Das [Godmodden](#godmodding) eines anderen [PC](#personal-character-(pc)) ohne deren Erlaubnis.
+Das [Godmodden](#godmodding) eines anderen [PC](#personal-character-pc) ohne deren Erlaubnis.
 
 ### Strafe
 TBD
@@ -74,7 +74,7 @@ TBD
 ## Metagaming
 
 ### Definition
-Das Nutzen von Informationen, welche man [OOC](#out-of-character-(ooc)) erfahren hat.
+Das Nutzen von Informationen, welche man [OOC](#out-of-character-ooc) erfahren hat.
 
 ### Strafe
 TBD
@@ -82,7 +82,7 @@ TBD
 ## Retconning
 
 ### Definition
-Das Neuentscheiden über die Geschichte eines [PC](#personal-character-(pc)). Deutliche Verletzung der Realität und Glaubwürdigkeit der Geschichte.
+Das Neuentscheiden über die Geschichte eines [PC](#personal-character-pc). Deutliche Verletzung der Realität und Glaubwürdigkeit der Geschichte.
 
 ### Strafe
 TBD
