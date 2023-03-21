@@ -4,6 +4,9 @@ Jedem Teammitglied steht zu, die Strafe nach eigenem Ermessen und Härte des Ver
 # Begriffsklärung
 Hier werden einige Begriffe, die für das Roleplayen wichtig sind, aufgezählt und erklärt.
 
+## Roleplayer
+Jeder Spieler der auf dem Server und kein Mitglied des Serverteams ist.
+
 ## In Character (IC)
 Dinge die ein Charakter sagt. IC zählt für den gesamten normalen Minecraft-Chat (sprich alles außerhalb Commands, welche mit "/" in der Nachricht beginnen, und dem [OOC-Chat](#out-of-character-ooc)).
 
@@ -11,6 +14,7 @@ Dinge die ein Charakter sagt. IC zählt für den gesamten normalen Minecraft-Cha
 Dinge die außerhalb des Roleplays gesagt werden (sprich alles was im Chat mit "-" am Anfang der Nachricht geschrieben wird). Alle Informationen die hier übermittelt werden dürfen nicht im [IC](#in-character-ic) genutzt werden.
 
 ## Personal Character (PC)
+Der genutzte Roleplay Charakter des [Roleplayers](#roleplayer).
 
 # Regeln
 Hier folgen die Regeln an die sich jeder normale Spieler zu jeder Zeit halten muss.
