@@ -14,7 +14,7 @@ Bezieht sich auf einen Spieler, der sich aktiv am [Roleplay-Aspekt](#roleplay) d
 Wenn man "In-Character" ist, handelt man im [Roleplay](#Roleplay) aus der Perspektive des [Personal-Character](#Personal-Character-PC). Man spricht, agiert und reagiert also so, wie es für den [Personal-Character](#Personal-Character-PC) passend ist. (Hierzu zählen alle Nachrichten die im [Roleplay-Chat](#Roleplay-Chat) geschrieben wurden)
 
 ## Out-of-Character (OOC)
-Wenn man "Out-of-Character" ist, handel man **nicht** im [Roleplay](#Roleplay) das kann gerade dann nützlich sein, wenn man sich beispielsweise korrigiert oder anderen Spielern Feedback gibt.
+Wenn man "Out-of-Character" ist, handelt man **nicht** im [Roleplay](#Roleplay). Das kann gerade dann nützlich sein, wenn man sich beispielsweise korrigiert oder anderen Spielern Feedback gibt.
 
 ## Personal-Character (PC)
 Bezieht sich auf den fiktive Charakter, die ein [Roleplayer](#roleplayer) für sich selbst erstellt hat und im [Roleplay](#roleplay) spielt. Dieser Charakter kann individuell gestaltet werden und hat oft eine eigene Hintergrundgeschichte, Persönlichkeit, Stärken, Schwächen und Eigenschaften, die im Spiel dargestellt werden. Der Personal-Character ermöglicht es dem [Roleplayer](#roleplayer), in die Rolle einer anderen Person zu schlüpfen und auf eine immersive Weise in die Spielwelt einzutauchen, indem er die Entscheidungen und Handlungen ausführt, die seinem Charakter entsprechen.
