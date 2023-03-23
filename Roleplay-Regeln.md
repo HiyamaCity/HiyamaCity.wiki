@@ -11,7 +11,7 @@ Ist eine Form des kreativen Schreibens, bei der man in die Rolle eines Charakter
 Ist jeder Spieler, der auf dem Server ist und kein Mitglied des Teams ist.
 
 ## In-Character (IC)
-Wenn man "In-Character" ist, handelt man im [Roleplay](#Roleplay) aus der Perspektive des [Personal-Character](#Personal-Character (PC). Man spricht, agiert und reagiert also so, wie es für den [Personal-Character](#Personal-Character (PC) passend ist. (Hierzu zählen alle Nachrichten die nicht im [Roleplay-Chat](#Roleplay-Chat) geschrieben wurden)
+Wenn man "In-Character" ist, handelt man im [Roleplay](#Roleplay) aus der Perspektive des [Personal-Character](#Personal-Character (PC)). Man spricht, agiert und reagiert also so, wie es für den [Personal-Character](#Personal-Character (PC)) passend ist. (Hierzu zählen alle Nachrichten die nicht im [Roleplay-Chat](#Roleplay-Chat) geschrieben wurden)
 
 ## Out-of-Character (OOC)
 Wenn man "Out-of-Character" ist, handel man **nicht** im [Roleplay](#Roleplay) das kann gerade dann nützlich sein, wenn man sich beispielsweise korrigiert oder anderen Spielern Feedback gibt.
