@@ -23,7 +23,7 @@ Der genutzte Charakter des [Roleplayers](#roleplayer).
 Hierzu zählt jede Nachricht die im normalen Minecraft-Chat geschrieben wird, ausgenommen der Nachrichten aus dem [Out-of-Character-Chat](#Out-of-Characer-Chat).
 
 ## Out-of-Characer-Chat
-Eine Nachricht zählt dann als [Out-of-Character](#Out-of-Character-(OOC))-Nachricht, wenn diese mit einem `-` im Chat begonnen wurde. Diese Nachrichten werden vom Chat besonders hervorgehoben und visuell vom normalen [Roleplay-Chat](#Roleplay-Chat) abgesetzt. Der [Out-of-Character-Chat](#Out-of-Characer-Chat) kann zum Beispiel genutzt werden um sich zu korrigieren, Feedback an andere Spieler zu geben oder um sich außerhalb des [Roleplays](#Roleplay) zu unterhalten.
+Eine Nachricht zählt dann als [Out-of-Character](#Out-of-Character-OOC)-Nachricht, wenn diese mit einem `-` im Chat begonnen wurde. Diese Nachrichten werden vom Chat besonders hervorgehoben und visuell vom normalen [Roleplay-Chat](#Roleplay-Chat) abgesetzt. Der [Out-of-Character-Chat](#Out-of-Characer-Chat) kann zum Beispiel genutzt werden um sich zu korrigieren, Feedback an andere Spieler zu geben oder um sich außerhalb des [Roleplays](#Roleplay) zu unterhalten.
 
 # Regeln
 Hier folgen die Regeln an die sich jeder normale Spieler zu jeder Zeit halten muss.
