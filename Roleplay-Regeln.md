@@ -4,17 +4,26 @@ Jedem Teammitglied steht zu, die Strafe nach eigenem Ermessen und Härte des Ver
 # Begriffsklärung
 Hier werden einige Begriffe, die für das Roleplayen wichtig sind, aufgezählt und erklärt.
 
+## Roleplay
+Ist eine Form des kreativen Schreibens, bei der man in die Rolle eines Charakters schlüpft und dessen Handlungen und Interaktionen in einer bestimmten Situation spielt.
+
 ## Roleplayer
-Jeder Spieler der auf dem Server und kein Mitglied des Serverteams ist.
+Ist jeder Spieler, der auf dem Server ist und kein Mitglied des Teams ist.
 
-## In Character (IC)
-Dinge die ein Charakter sagt. IC zählt für den gesamten normalen Minecraft-Chat (sprich alles außerhalb Commands, welche mit "/" in der Nachricht beginnen, und dem [OOC-Chat](#out-of-character-ooc)).
+## In-Character (IC)
+Wenn man "In-Character" ist, handelt man im [[#Roleplay]] aus der Perspektive des [[#Personal Character (PC)]]. Man spricht, agiert und reagiert also so, wie es für den [[#Personal Character (PC)]] passend ist. (Hierzu zählen alle Nachrichten die nicht im [[#Roleplay-Chat]] geschrieben wurden)
 
-## Out of Character (OOC)
-Dinge die außerhalb des Roleplays gesagt werden (sprich alles was im Chat mit "-" am Anfang der Nachricht geschrieben wird). Alle Informationen die hier übermittelt werden dürfen nicht im [IC](#in-character-ic) genutzt werden.
+## Out-of-Character (OOC)
+Wenn man "Out-of-Character" ist, handel man **nicht** im [[#Roleplay]] das kann gerade dann nützlich sein, wenn man sich beispielsweise korrigiert oder anderen Spielern Feedback gibt.
 
 ## Personal Character (PC)
-Der genutzte Roleplay Charakter des [Roleplayers](#roleplayer).
+Der genutzte Charakter des [Roleplayers](#roleplayer).
+
+## Roleplay-Chat
+Hierzu zählt jede Nachricht die im normalen Minecraft-Chat geschrieben wird, ausgenommen der Nachrichten aus dem [[#Out-of-Characer-Chat]].
+
+## Out-of-Characer-Chat
+Eine Nachricht zählt dann als [[#Out of Character (OOC)]]-Nachricht, wenn diese mit einem `-` im Chat begonnen wurde. Diese Nachrichten werden vom Chat besonders hervorgehoben und visuell vom normalen [[#Roleplay-Chat]] abgesetzt. Der [[#Out-of-Characer-Chat]] kann zum Beispiel genutzt werden um sich zu korrigieren, Feedback an andere Spieler zu geben oder um sich außerhalb des [Roleplays](#Roleplay) zu unterhalten.
 
 # Regeln
 Hier folgen die Regeln an die sich jeder normale Spieler zu jeder Zeit halten muss.
