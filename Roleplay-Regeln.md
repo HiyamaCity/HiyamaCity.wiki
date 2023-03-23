@@ -8,7 +8,7 @@ In diesem Kapitel geht es um die Begriffsklärung im Kontext von Rollenspielen. 
 Ist eine Form des kreativen Schreibens, bei der man in die Rolle eines Charakters schlüpft und dessen Handlungen und Interaktionen in einer bestimmten Situation spielt.
 
 ## Roleplayer
-Bezieht sich auf einen Spieler, der sich aktiv am Roleplay-Aspekt des Servers beteiligt, indem er die Rolle eines fiktiven Charakters übernimmt und innerhalb der Spielwelt handelt. Diese Spieler sind normalerweise nicht Teil des Serverteams oder haben keine anderen Indikatoren, die darauf hindeuten, dass sie nicht am Roleplay teilnehmen. Der Fokus liegt darauf, eine immersive Erfahrung zu schaffen, indem man sich an eine bestimmte Rolle hält und Handlungen ausführt, die dem Charakter entsprechen, den man spielt.
+Bezieht sich auf einen Spieler, der sich aktiv am [Roleplay-Aspekt](#roleplay) des Servers beteiligt, indem er die Rolle eines [fiktiven Charakters](#Personal-Character-PC) übernimmt und innerhalb der Spielwelt handelt. Diese Spieler sind normalerweise nicht Teil des Serverteams oder haben keine anderen Indikatoren, die darauf hindeuten, dass sie nicht am Roleplay teilnehmen. Der Fokus liegt darauf, eine immersive Erfahrung zu schaffen, indem man sich an eine bestimmte Rolle hält und Handlungen ausführt, die dem Charakter entsprechen, den man spielt.
 
 ## In-Character (IC)
 Wenn man "In-Character" ist, handelt man im [Roleplay](#Roleplay) aus der Perspektive des [Personal-Character](#Personal-Character-PC). Man spricht, agiert und reagiert also so, wie es für den [Personal-Character](#Personal-Character-PC) passend ist. (Hierzu zählen alle Nachrichten die nicht im [Roleplay-Chat](#Roleplay-Chat) geschrieben wurden)
